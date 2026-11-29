@@ -1,0 +1,67 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          DATA EMPLOYEE2;
+5          INFILE DATALINES DSD MISSOVER FIRSTOBS=2;
+6          INPUT A B$ C$ D$ E$ F$ G$ H$ I$ J$ K$ L$ M$ N$ O$ P$ Q$ R$ S$ T$ U$ V$ W$ X$ Y$ Z$;
+7          DATALINES;
+29         ;
+30         RUN;
+NOTE: DATA WORK.EMPLOYEE2
+
+NOTE: Processing inline DATALINES (21 lines)
+
+NOTE: The data set WORK.EMPLOYEE2 has 20 observations and 26 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+31
+32         DATA EMP_FEM;
+33         SET EMPLOYEE2;
+34         IF V = 'Female';
+35         RUN;
+NOTE: DATA WORK.EMP_FEM
+
+
+NOTE: There were 20 observations read from the data set WORK.EMPLOYEE2.
+NOTE: The data set WORK.EMP_FEM has 11 observations and 26 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+36
+37         /*
+38         PROC SQL;
+39         	SELECT | CAMPOS AGRUPADORES |,| FUNNCIONES DE AGREGADO | FROM TABLE
+40         	GROUP BY | CAMPOS AGRUPADORES;
+41         QUIT;
+42         */
+43
+44         /*PRIMERA CONSULTA */
+45
+46         PROC SQL;
+47         	SELECT G,COUNT(Z) AS CONTEO1 FROM EMPLOYEE2
+48         	GROUP BY G;
+49         QUIT;
+NOTE: PROC SQL 
+
+NOTE: PROC SQL statement used.
+50
+51         /*SEGUNDA CONSULTA */
+52         PROC SQL;
+53         	SELECT V,COUNT(Z) AS CONTEO2 FROM EMPLOYEE2
+54         	GROUP BY V;
+55         QUIT;
+NOTE: PROC SQL 
+
+NOTE: PROC SQL statement used.
+56
+57         /*TERCERA CONSULTA*/
+58
+59         PROC SQL;
+60         	SELECT Y,COUNT(Z) AS CONTEO3 FROM EMPLOYEE2
+61         	GROUP BY Y;
+62         QUIT;
+NOTE: PROC SQL 
+
+NOTE: PROC SQL statement used.
