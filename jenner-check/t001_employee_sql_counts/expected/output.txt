@@ -1,0 +1,23 @@
+                                                   The Jenner System               11:38 Sunday, November 29, 2026     1
+
+G          CONTEO1
+------------------
+Senior B         3
+Shared S         2
+Software        15
+
+                                                   The Jenner System               11:38 Sunday, November 29, 2026     2
+
+V          CONTEO2
+------------------
+Female          11
+Male             9
+
+                                                   The Jenner System               11:38 Sunday, November 29, 2026     3
+
+Y          CONTEO3
+------------------
+Divorced         2
+Married          6
+Single           7
+Widowed          5

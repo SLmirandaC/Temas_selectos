@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_employee_sql_counts",
+  "source_file": "EQUIPO 1 TAREA 2.sas",
+  "source_blob_sha": "d1b01840b316c71a784e994da7d6efdde38594f9",
+  "source_commit": "3c2b1a90f80a40dfc2b7cd0853f520690d9ce401",
+  "notes": "DATA step read + female filter and the three GROUP BY count queries; the INFILE is pointed at the first 20 rows of employee_data_200_1 as inline DATALINES; the first PROC SQL (stray semicolon before ORDER BY) is left out."
+}
